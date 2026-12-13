@@ -4,6 +4,8 @@ An overlay for Windows games: frame rate and frame time, processor and graphics 
 temperature, power, fan, video memory, memory, network, battery and free disk space, in four
 designs, on any corner of any display.
 
+![Visor Overlay page in the Dark Purple theme: placement sliders on the left and a live preview of the panel on the right](https://s8-software.pages.dev/assets/visor-ui-overlay.png)
+
 This repository is the download and release-notes home for Visor. The application source is
 closed; only builds are published here.
 
